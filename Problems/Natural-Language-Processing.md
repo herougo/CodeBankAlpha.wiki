@@ -1,0 +1,19 @@
+- Question Answering
+    - bAbI
+    - IR-based
+    - knowleedge-based and hybrid
+    - factoid
+- Named Entity Recognition
+- Sentiment Analysis
+- Machine Translation
+- (AdeptMind Problems)
+- Chunking
+- Parse Trees
+- Part of Speech (POS) Tagging
+- Spelling Correction
+- Word Similarity
+- Sentence Similarity
+- Relationship Extraction
+- Coreference Resolution
+- Dependency Parsing
+- Duplicate Quora Questions

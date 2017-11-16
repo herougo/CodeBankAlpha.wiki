@@ -1,0 +1,25 @@
+- Karatsuba's Algorithm
+- Dijkstra's Algorithm
+- Floyd-Warshall
+- Prim's Algorithm
+- Kruskall's Algorithm
+- Quickselect
+- Sorting
+    - Bubble Sort
+    - Merge Sort
+    - Heap Sort
+    - Select Sort
+    - Insertion Sort
+    - Quicksort
+    - Count Sort
+    - LSD-Radix Sort
+- String Matching
+    - Knuth-Morris-Pratt Algorithm
+    - Boyer-Moore Algorithm
+    - Rabin-Karp Footprint Algorithm
+- Compression
+    - Huffman Coding
+    - Run-Length Encoding
+    - (Lempel-Ziv family)
+    - Move-To-Front
+    - Burrows-Wheeler Transform

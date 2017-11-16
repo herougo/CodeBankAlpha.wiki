@@ -8,7 +8,6 @@ year    | source | training accuracy | test accuracy | approach
 2016 | Joe | 0.99 | 0.99 | gated character model
 
 - **most popular techniques**:
-
 - **difficulty**: open
 
 Other

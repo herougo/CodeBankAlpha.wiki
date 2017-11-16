@@ -6,7 +6,6 @@
 - Named Entity Recognition
 - Sentiment Analysis
 - Machine Translation
-- (AdeptMind Problems)
 - Chunking
 - Parse Trees
 - Part of Speech (POS) Tagging

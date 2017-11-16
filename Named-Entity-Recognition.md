@@ -8,7 +8,8 @@ year    | source | training accuracy | test accuracy | approach
 2016 | Joe | 0.99 | 0.99 | [gated character model](https://github.com/herougo/CodeBankAlpha/wiki/Missing-Link)
 
 - **most popular techniques**:
-  - [gated character model](https://github.com/herougo/CodeBankAlpha/wiki/Missing-Link)
+  - [Gated Character Model](https://github.com/herougo/CodeBankAlpha/wiki/Missing-Link)
+  - [Bidirectional Neural Network](https://github.com/herougo/CodeBankAlpha/wiki/Missing-Link)
 - **difficulty**: open
 
 Other

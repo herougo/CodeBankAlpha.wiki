@@ -1,4 +1,4 @@
-- reference paper: https://github.com/herougo/CodeBankAlpha/wiki/SqueezeNet
+- reference paper: https://github.com/herougo/CodeBankAlpha/wiki/SqueezeNetPaper
 - **author source code**:
   - [Caffe] https://github.com/DeepScale/SqueezeNet
 - **other implementations**:

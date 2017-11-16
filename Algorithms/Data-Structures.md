@@ -1,0 +1,21 @@
+Data Structures
+- Min Heap
+- Max Heap
+- Fibonacci Heap
+- Splay Tree
+- Graph
+- Directed Graph
+- Binary Search Tree
+- Balanced BST
+    - AVL Trees
+    - Red-Black Trees
+- Dynamic Ordering
+    - Move-To-Front
+    - Transpose
+- Skip List
+- Trie
+- Compressed Trie (Patricia Trie)
+- Hashing
+    - Linear Probing
+    - Double Hashing
+    - Cuckoo Hashing

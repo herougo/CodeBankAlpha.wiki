@@ -3,6 +3,7 @@
     - Variational Autoencoder
     - Neural Turing Machine
     - WaveNet
+    - [SqueezeNet](https://github.com/herougo/CodeBankAlpha/wiki/SqueezeNetCode)
 - Reinforcement Learning
     - Monte Carlo
     - Q Learning

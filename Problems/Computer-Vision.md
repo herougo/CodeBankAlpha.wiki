@@ -2,7 +2,7 @@ Classic Computer Vision
 
 - Object Recognition
 - Image Semantic Segmentation
-- image Instance Segmentation
+- Image Instance Segmentation
 - Image Localization
 - Body Pose Estimation
 - Optical Character Recognition

@@ -5,7 +5,7 @@ SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model si
 - **author source code**:
   - [Caffe] [https://github.com/DeepScale/SqueezeNet](https://github.com/DeepScale/SqueezeNet)
 - **other implementations**:
-  - [mxnet] [https://github.com/haria/SqueezeNet/commit/0cf57539375fd5429275af36fc94c774503427c3](https://github.com/haria/SqueezeNet/commit/0cf57539375fd5429275af36fc94c774503427c3)
+  - [MXNet] [https://github.com/haria/SqueezeNet/commit/0cf57539375fd5429275af36fc94c774503427c3](https://github.com/haria/SqueezeNet/commit/0cf57539375fd5429275af36fc94c774503427c3)
   - [chainer] [https://github.com/ejlb/squeezenet-chainer](https://github.com/ejlb/squeezenet-chainer)
   - [Keras] [https://github.com/DT42/squeezenet_demo](https://github.com/DT42/squeezenet_demo)
   - [Tensorflow] [https://github.com/taehoonlee/tensornets](https://github.com/taehoonlee/tensornets)

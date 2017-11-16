@@ -42,7 +42,6 @@ SOTA Tracking
 - https://www.reddit.com/r/MachineLearning/comments/7bqpdi/d_collecting_state_of_the_art_result_for_all/
 - https://www.eff.org/ai/metrics#Problems,-Metrics,-and-Datasets
     - https://github.com/AI-metrics/AI-metrics
-
 - https://rodrigob.github.io/are_we_there_yet/build/#about
 
 Resources:

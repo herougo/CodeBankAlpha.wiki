@@ -1,0 +1,8 @@
+- reference paper: [https://github.com/herougo/CodeBankAlpha/wiki/Squeeze-Net](https://github.com/herougo/CodeBankAlpha/wiki/Squeeze-Net)
+- **author source code**:
+  - [Caffe] [https://github.com/DeepScale/SqueezeNet](https://github.com/DeepScale/SqueezeNet)
+- **other implementations**:
+  - [MXNet] [https://github.com/haria/SqueezeNet/commit/0cf57539375fd5429275af36fc94c774503427c3](https://github.com/haria/SqueezeNet/commit/0cf57539375fd5429275af36fc94c774503427c3)
+  - [chainer] [https://github.com/ejlb/squeezenet-chainer](https://github.com/ejlb/squeezenet-chainer)
+  - [Keras] [https://github.com/DT42/squeezenet_demo](https://github.com/DT42/squeezenet_demo)
+  - [Tensorflow] [https://github.com/taehoonlee/tensornets](https://github.com/taehoonlee/tensornets)

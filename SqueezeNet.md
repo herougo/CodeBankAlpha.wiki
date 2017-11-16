@@ -14,7 +14,6 @@ SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model si
   - [Lab41 Reading Group: SqueezeNet](https://gab41.lab41.org/lab41-reading-group-squeezenet-9b9d1d754c75)
 - **discussion**:
   - [ML Reddit](https://www.reddit.com/r/MachineLearning/comments/53c6mn/squeezenet_how_convolutional_neural_network/)
-- **referenced datasets**:
 - **results**:
   -  ImageNet (Deng et al., 2009) (ILSVRC 2012) dataset
      - top-1 accuracy: 60.4%

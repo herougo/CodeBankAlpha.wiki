@@ -30,8 +30,8 @@ Awesome-like
 
 Code Sources
 
-- github.com
-- gist.github.com
+- https://github.com
+- https://gist.github.com
 
 Implementations
 

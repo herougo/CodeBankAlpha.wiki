@@ -5,14 +5,18 @@
 
 year    | source | training accuracy | test accuracy | approach
 ------- | ------ | ----------------- | ------------- | --------
-2016 | Joe | 0.99 | 0.99 | gated character model
+2016 | Joe | 0.99 | 0.99 | [gated character model](https://github.com/herougo/CodeBankAlpha/wiki/Missing-Link)
 
 - **most popular techniques**:
+  - [gated character model](https://github.com/herougo/CodeBankAlpha/wiki/Missing-Link)
 - **difficulty**: open
 
 Other
 
-- **starter kit**
-- **related problems**
+- **starter kit**: [GitHub](https://github.com/herougo/CodeBankAlpha/wiki/Missing-Link)
+- **related problems**: 
+  - [Person Name Named Entity Recognition](https://github.com/herougo/CodeBankAlpha/wiki/Missing-Link)
 - **data links**
+  - [NER 2012](https://github.com/herougo/CodeBankAlpha/wiki/Missing-Link)
+  - [NER 2015](https://github.com/herougo/CodeBankAlpha/wiki/Missing-Link)
 - **code interface**

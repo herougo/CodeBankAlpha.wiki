@@ -3,7 +3,7 @@
     - IR-based
     - knowleedge-based and hybrid
     - factoid
-- Named Entity Recognition
+- [Named Entity Recognition](https://github.com/herougo/CodeBankAlpha/wiki/Named-Entity-Recognition)
 - Sentiment Analysis
 - Machine Translation
 - Chunking

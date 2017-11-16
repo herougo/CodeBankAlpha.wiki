@@ -1,1 +1,1 @@
-- [SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size](https://github.com/herougo/CodeBankAlpha/wiki/SqueezeNet)
+- [SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size](https://github.com/herougo/CodeBankAlpha/wiki/SqueezeNetPaper)

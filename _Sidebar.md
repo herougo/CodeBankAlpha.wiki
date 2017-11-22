@@ -4,5 +4,5 @@ Home
 - [Algorithms](https://github.com/herougo/CodeBankAlpha/wiki/Algorithms)
 - [Tools](https://github.com/herougo/CodeBankAlpha/wiki/Tools)
 - [Data](https://github.com/herougo/CodeBankAlpha/wiki/Data)
-- [Paper](https://github.com/herougo/CodeBankAlpha/wiki/Paper)
+- [Papers](https://github.com/herougo/CodeBankAlpha/wiki/Papers)
 - [Other Resources](https://github.com/herougo/CodeBankAlpha/wiki/Other-Resources)

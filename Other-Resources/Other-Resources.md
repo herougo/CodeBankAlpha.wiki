@@ -17,6 +17,7 @@ Awesome
 - Deep Learning for NLP: https://github.com/brianspiering/awesome-dl4nlp
 - NLP: https://github.com/dparlevliet/awesome-nlp
 - Pytorch Implementations: https://github.com/bharathgs/Awesome-pytorch-list
+- Semantic Segmentation + Code: https://github.com/mrgloom/awesome-semantic-segmentation
 
 Awesome-like
 
@@ -53,6 +54,7 @@ Resources:
 - Like arxiv: https://openreview.net/
 - https://www.reddit.com/r/MachineLearning/comments/7bqpdi/d_collecting_state_of_the_art_result_for_all/
 - https://www.reddit.com/r/MachineLearning/comments/7gevmi/d_would_anyone_find_useful_a_github_for_trained/
+- http://arxiv-sanity.com
 
 Data Set Names
 

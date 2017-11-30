@@ -43,6 +43,7 @@ SOTA Tracking
 - https://www.eff.org/ai/metrics#Problems,-Metrics,-and-Datasets
     - https://github.com/AI-metrics/AI-metrics
 - https://rodrigob.github.io/are_we_there_yet/build/#about
+- https://github.com/ilkarman/DeepLearningFrameworks
 
 Resources:
 

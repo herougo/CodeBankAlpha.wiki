@@ -51,6 +51,7 @@ Resources:
 - "See where science is headed" [https://meta.com](https://meta.com/)
 - Like arxiv: https://openreview.net/
 - https://www.reddit.com/r/MachineLearning/comments/7bqpdi/d_collecting_state_of_the_art_result_for_all/
+- https://www.reddit.com/r/MachineLearning/comments/7gevmi/d_would_anyone_find_useful_a_github_for_trained/
 
 Data Set Names
 

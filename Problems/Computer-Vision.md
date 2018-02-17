@@ -41,3 +41,6 @@ Other Computer Vision
     - output: original complete image
 - Real Image / Video Remastering
 - Cartoon Image / Image Remastering
+- Visual Relationship Extraction
+    - input: image
+    - output: tags representing object instances, attributes, relationships, region descriptions, etc.
